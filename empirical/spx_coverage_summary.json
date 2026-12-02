@@ -1,0 +1,9 @@
+{
+ "raw_days_below97": 320,
+ "adj_days_below97": 0,
+ "ratio_days_below97": 70,
+ "raw_min": 0.9520000000000006,
+ "adj_min": 0.9720000000000006,
+ "ratio_min": 0.9680000000000006,
+ "n_windows": 5038
+}

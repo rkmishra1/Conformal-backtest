@@ -1,0 +1,98 @@
+{
+ "asset": "STOXX50E",
+ "model": "QGBM",
+ "recal": 60,
+ "n_cal": 250,
+ "n_eval": 3450,
+ "first_eval": "2012-03-23",
+ "last_eval": "2025-12-30",
+ "cov_raw": 0.9631884057971014,
+ "cov_adj": 0.9901449275362318,
+ "cov_floor": 0.9901449275362318,
+ "cov_ratio": 0.9904347826086957,
+ "kupiec_p_raw": 0.0,
+ "kupiec_p_adj": 0.9316569547739983,
+ "kupiec_p_ratio": 0.7959910720920466,
+ "viol_raw": 0.03536231884057971,
+ "viol_adj": 0.0034782608695652175,
+ "viol_floor": 0.0034782608695652175,
+ "viol_ratio": 0.0034782608695652175,
+ "breach_ratio_raw": 0.3651555155871971,
+ "breach_ratio_es": 0.2624733689786489,
+ "cost_es": 0.31985908776951755,
+ "cost_floor": 1.1521096863559648,
+ "cost_ratio": 1.4658610143157276,
+ "tau": 0.03555685439567078,
+ "kappa": 0.0008889213598917702,
+ "B": 0.1777842719783539,
+ "stress": {
+  "GFC2008": {
+   "raw": null,
+   "adj": null,
+   "floor": null,
+   "ratio": null
+  },
+  "COVID2020": {
+   "raw": 0.20408163265306123,
+   "adj": 0.061224489795918366,
+   "floor": 0.061224489795918366,
+   "ratio": 0.04081632653061224
+  },
+  "Rates2022": {
+   "raw": 0.04739336492890995,
+   "adj": 0.0,
+   "floor": 0.0,
+   "ratio": 0.0
+  }
+ },
+ "monitor": {
+  "add": {
+   "2013": false,
+   "2014": true,
+   "2015": false,
+   "2016": false,
+   "2017": false,
+   "2018": true,
+   "2019": false,
+   "2020": true,
+   "2021": false,
+   "2022": false,
+   "2023": false,
+   "2024": false,
+   "2025": false
+  },
+  "ratio": {
+   "2013": false,
+   "2014": true,
+   "2015": false,
+   "2016": false,
+   "2017": false,
+   "2018": true,
+   "2019": false,
+   "2020": true,
+   "2021": false,
+   "2022": true,
+   "2023": false,
+   "2024": false,
+   "2025": false
+  },
+  "joint": {
+   "2013": false,
+   "2014": true,
+   "2015": false,
+   "2016": false,
+   "2017": false,
+   "2018": true,
+   "2019": false,
+   "2020": false,
+   "2021": false,
+   "2022": true,
+   "2023": false,
+   "2024": false,
+   "2025": false
+  }
+ },
+ "mon_share_add": 0.23076923076923078,
+ "mon_share_ratio": 0.3076923076923077,
+ "mon_share_joint": 0.23076923076923078
+}

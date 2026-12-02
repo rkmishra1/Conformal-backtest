@@ -1,0 +1,94 @@
+{
+ "vol": {
+  "1.0": {
+   "kupiec": 0.1325,
+   "christ_cc": 0.0125,
+   "as2": 0.0975,
+   "mon_block": 0.0525,
+   "mon_block_ratio": 0.0475,
+   "ep_ratio": 0.02
+  },
+  "1.1": {
+   "kupiec": 0.0725,
+   "christ_cc": 0.0175,
+   "as2": 0.1125,
+   "mon_block": 0.02,
+   "mon_block_ratio": 0.0525,
+   "ep_ratio": 0.0475
+  },
+  "1.25": {
+   "kupiec": 0.13,
+   "christ_cc": 0.0675,
+   "as2": 0.255,
+   "mon_block": 0.02,
+   "mon_block_ratio": 0.09,
+   "ep_ratio": 0.055
+  },
+  "1.5": {
+   "kupiec": 0.2375,
+   "christ_cc": 0.1475,
+   "as2": 0.475,
+   "mon_block": 0.0025,
+   "mon_block_ratio": 0.12,
+   "ep_ratio": 0.1475
+  },
+  "2.0": {
+   "kupiec": 0.3625,
+   "christ_cc": 0.2875,
+   "as2": 0.65,
+   "mon_block": 0.0,
+   "mon_block_ratio": 0.1575,
+   "ep_ratio": 0.1925
+  },
+  "3.0": {
+   "kupiec": 0.575,
+   "christ_cc": 0.5,
+   "as2": 0.83,
+   "mon_block": 0.0075,
+   "mon_block_ratio": 0.225,
+   "ep_ratio": 0.415
+  }
+ },
+ "df": {
+  "5.0": {
+   "kupiec": 0.16,
+   "christ_cc": 0.085,
+   "as2": 0.23,
+   "mon_block": 0.065,
+   "mon_block_ratio": 0.0375,
+   "ep_ratio": 0.02
+  },
+  "4.0": {
+   "kupiec": 0.1675,
+   "christ_cc": 0.075,
+   "as2": 0.2,
+   "mon_block": 0.0775,
+   "mon_block_ratio": 0.03,
+   "ep_ratio": 0.0325
+  },
+  "3.5": {
+   "kupiec": 0.12,
+   "christ_cc": 0.05,
+   "as2": 0.195,
+   "mon_block": 0.0725,
+   "mon_block_ratio": 0.01,
+   "ep_ratio": 0.0075
+  },
+  "3.0": {
+   "kupiec": 0.12,
+   "christ_cc": 0.05,
+   "as2": 0.2,
+   "mon_block": 0.065,
+   "mon_block_ratio": 0.0075,
+   "ep_ratio": 0.0125
+  },
+  "2.5": {
+   "kupiec": 0.115,
+   "christ_cc": 0.0125,
+   "as2": 0.0825,
+   "mon_block": 0.1275,
+   "mon_block_ratio": 0.0,
+   "ep_ratio": 0.0075
+  }
+ }
+}

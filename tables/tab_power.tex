@@ -1,0 +1,21 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Misspecified model, GARCH-t data} & \multicolumn{3}{c}{Break at the start of evaluation} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & GARCH-N & HS & QGBM & vol, GARCH-N & df, GARCH-N & vol, HS \\
+\midrule
+Kupiec & 13.1 & 29.8 & 74.0 & 20.6 & 13.3 & 67.0 \\
+Christoffersen, independence & 1.8 & 5.3 & 3.0 & 1.8 & 1.7 & 5.1 \\
+Christoffersen, cond.\ coverage & 6.4 & 12.5 & 67.7 & 12.3 & 5.6 & 59.0 \\
+Acerbi-Sz\'ekely $Z_1$ & 51.7 & 10.0 & n/a & 12.5 & 71.9 & 11.1 \\
+Acerbi-Sz\'ekely $Z_2$ & 19.9 & 21.6 & n/a & 40.6 & 18.0 & 78.0 \\
+\addlinespace
+Single-score monitor (Prop.~\ref{prop:anytime}) & 4.9 & 10.7 & 7.3 & 7.6 & 4.6 & 13.9 \\
+Tail-count monitor, additive (Prop.~\ref{prop:block}) & 6.6 & 37.3 & 16.0 & 0.7 & 6.6 & 50.5 \\
+Tail-count monitor, ratio (Prop.~\ref{prop:block}) & 4.2 & 26.1 & 14.3 & 11.3 & 0.8 & 55.4 \\
+\addlinespace
+Test martingale, additive, rolling & 23.4 & 33.3 & 25.0 & 10.5 & 39.8 & 40.1 \\
+Test martingale, additive, full history & 23.1 & 36.5 & 24.7 & 10.1 & 44.6 & 44.0 \\
+Test martingale, ratio, full history & 2.0 & 12.9 & 9.7 & 15.2 & 1.7 & 46.3 \\
+\bottomrule
+\end{tabular}
